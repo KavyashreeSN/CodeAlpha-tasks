@@ -1,4 +1,4 @@
-# CodeAlpha
+# CodeAlpha-tasks
 
 Collection of full-stack projects for the CodeAlpha program.
 
@@ -16,7 +16,7 @@ Each project has its own `README.md` and environment setup. Copy `.env.example` 
 ## Structure
 
 ```
-CodeAlpha/
+CodeAlpha-tasks/
 ├── ShopVerse/          # E-Commerce App
 ├── meetsphere/         # Zoom Clone (MeetSphere)
 └── README.md
