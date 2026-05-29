@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopVerse - Your Ultimate Shopping Destination</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="/" class="logo">🛍️ Shop<span>Verse</span></a>
+      <button class="hamburger" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/products">Products</a></li>
+        <li><a href="/orders">My Orders</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="/cart" class="cart-btn">🛒 Cart <span class="cart-count">0</span></a>
+        <div class="user-info auth-links">
+          <a href="/login" class="btn btn-sm btn-outline" style="color:white;border-color:white;">Login</a>
+          <a href="/register" class="btn btn-sm btn-secondary">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Discover Amazing <span>Deals</span> Every Day</h1>
+      <p>Shop the latest electronics, fashion, books, and more at unbeatable prices. Free shipping on all orders!</p>
+      <div class="hero-buttons">
+        <a href="/products" class="btn btn-secondary btn-lg">Shop Now</a>
+        <a href="/register" class="btn btn-outline btn-lg" style="color:white;border-color:white;">Create Account</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Products</h2>
+        <p>Handpicked items just for you</p>
+      </div>
+      <div class="product-grid" id="featuredProducts">
+        <div class="page-loader"><div class="spinner"></div></div>
+      </div>
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="/products" class="btn btn-primary btn-lg">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" style="background:var(--white);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Shop With Us?</h2>
+        <p>We make online shopping simple and secure</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3>Free Shipping</h3>
+          <p>Free delivery on all orders across India</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Secure Payment</h3>
+          <p>Your data is protected with encryption</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">↩️</div>
+          <h3>Easy Returns</h3>
+          <p>30-day hassle-free return policy</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Our team is always here to help you</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>🛍️ ShopVerse</h4>
+        <p>Your one-stop destination for online shopping. Quality products at great prices.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/products">Products</a></li>
+          <li><a href="/cart">Cart</a></li>
+          <li><a href="/orders">My Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <ul>
+          <li><a href="/login">Login</a></li>
+          <li><a href="/register">Register</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="/products?category=Electronics">Electronics</a></li>
+          <li><a href="/products?category=Fashion">Fashion</a></li>
+          <li><a href="/products?category=Books">Books</a></li>
+          <li><a href="/products?category=Home">Home</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 ShopVerse. Built for College Assignment — BE Computer Science.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

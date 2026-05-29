@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart - ShopVerse</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="/" class="logo">🛍️ Shop<span>Verse</span></a>
+      <button class="hamburger" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/products">Products</a></li>
+        <li><a href="/orders">My Orders</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="/cart" class="cart-btn">🛒 Cart <span class="cart-count">0</span></a>
+        <div class="user-info auth-links">
+          <a href="/login" class="btn btn-sm btn-outline" style="color:white;border-color:white;">Login</a>
+          <a href="/register" class="btn btn-sm btn-secondary">Sign Up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container section">
+    <div class="page-title">
+      <div class="breadcrumb"><a href="/">Home</a> / Cart</div>
+      <h1>Shopping Cart</h1>
+      <p>Review your items before checkout</p>
+    </div>
+    <div id="cartContent">
+      <div class="page-loader"><div class="spinner"></div></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <p>&copy; 2026 ShopVerse. Built for College Assignment.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/cart.js"></script>
+</body>
+</html>
