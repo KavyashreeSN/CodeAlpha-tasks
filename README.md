@@ -39,7 +39,7 @@ portfolio/
 ## 2. Backend setup
 
 ```bash
-cd backend
+cd portfolio/backend
 npm install
 cp .env.example .env
 ```
@@ -101,7 +101,7 @@ Example request body for `POST /api/projects`:
 In a separate terminal:
 
 ```bash
-cd frontend
+cd portfolio/frontend
 npm install
 cp .env.example .env
 ```
@@ -123,10 +123,10 @@ Projects section will load data straight from MongoDB.
 
 ## 4. Customizing content
 
-- **Name, bio, socials:** `frontend/src/data/staticData.js` (also update the
-  hero copy in `frontend/src/components/Hero.jsx` and the page title in
-  `frontend/index.html`).
-- **Skills, Experience, Achievements:** also in `frontend/src/data/staticData.js`.
+- **Name, bio, socials:** `portfolio/frontend/src/data/staticData.js` (also update the
+  hero copy in `portfolio/frontend/src/components/Hero.jsx` and the page title in
+  `portfolio/frontend/index.html`).
+- **Skills, Experience, Achievements:** also in `portfolio/frontend/src/data/staticData.js`.
 - **Projects:** managed through the API/database, not hardcoded. Add them via
   `npm run seed` (backend) or by calling `POST /api/projects` with a tool like
   Postman or `curl`.
@@ -139,7 +139,7 @@ Projects section will load data straight from MongoDB.
 
 1. Push this repository to GitHub.
 2. In [Render](https://render.com), create a **New Web Service** and point it
-   at the repo, with **Root Directory** set to `backend`.
+  at the repo, with **Root Directory** set to `portfolio/backend`.
 3. Build command: `npm install`
    Start command: `npm start`
 4. Add environment variables in Render's dashboard:
@@ -151,7 +151,7 @@ Projects section will load data straight from MongoDB.
 ### Frontend → Vercel
 
 1. In [Vercel](https://vercel.com), import the same repo as a new project,
-   with **Root Directory** set to `frontend`.
+  with **Root Directory** set to `portfolio/frontend`.
 2. Framework preset: **Vite**.
 3. Add an environment variable:
    - `VITE_API_URL` — your deployed backend API, e.g. `https://your-backend.onrender.com/api`
