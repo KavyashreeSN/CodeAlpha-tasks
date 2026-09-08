@@ -173,3 +173,14 @@ Projects section will load data straight from MongoDB.
 - The contact form currently only stores messages in MongoDB — wiring up an
   email notification (e.g. via Nodemailer) is a natural next step if you want
   one, but is left out here to keep things simple.
+
+---
+
+## Other projects in this repository
+
+This repository also contains the following CodeAlpha projects:
+
+| Folder | Description |
+|--------|-------------|
+| [ShopVerse](./ShopVerse) | E-commerce store (Node.js, Express, MongoDB) |
+| [meetsphere](./meetsphere/meetsphere) | Video conferencing app — Zoom clone (React, Node.js, Socket.io) |
